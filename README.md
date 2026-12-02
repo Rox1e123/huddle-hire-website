@@ -58,3 +58,4 @@ Four images were sourced from Unsplash (`assets/images/`) under the Unsplash Lic
 - Interactive touches: sticky header that compacts on scroll, animated mobile menu, scroll-triggered reveal animations throughout, a hover-pausable scrolling keyword marquee, and hover states on cards/buttons — all disabled automatically for users with "reduce motion" turned on.
 - Accessibility: semantic landmarks, skip-to-content link, visible focus states, labelled form fields, `aria-current` on nav links, and the layout holds up down to 360px wide.
 - No fabricated stats, named team members, or client logos were added — only what's in the original copy. The stock photos are mood/atmosphere imagery, not depictions of real staff.
+
